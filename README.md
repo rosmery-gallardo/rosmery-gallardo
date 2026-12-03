@@ -17,6 +17,6 @@ En papernest (equipo de Follow up) creo herramientas internas, dashboards y solu
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/rosmery-gallardo/) · corarosmery@gmail.com
+[LinkedIn](https://www.linkedin.com/in/rosmerygallardo/) · corarosmery@gmail.com
 
 Busco un puesto de Full Stack Developer en Barcelona, híbrido o remoto.
